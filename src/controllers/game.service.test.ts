@@ -1,8 +1,8 @@
-import { GameService } from '../game.service';
-import GameModel from '../../models/game.model';
+import { GameService } from '../services/game.service';
+import GameModel from '../models/game.model';
 
 // On "mock" (simule) le modèle Mongoose pour isoler notre service
-jest.mock('../../models/game.model');
+jest.mock('../models/game.model');
 
 describe('GameService', () => {
   let gameService: GameService;

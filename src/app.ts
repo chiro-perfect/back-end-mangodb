@@ -2,7 +2,7 @@ import express, { Application } from 'express';
 import cors from 'cors';
 import connectDB from './config/database';
 import gameRoutes from './routes/game.routes';
-import { errorHandler } from './middlewares/errorHandler';
+import { errorHandler } from './services/errorHandler';
 
 
 const app: Application = express();
